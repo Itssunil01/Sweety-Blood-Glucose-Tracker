@@ -1,5 +1,4 @@
 import { ClipboardList, HeartPulse, LayoutDashboard, LogOut } from "lucide-react";
-import type { ReportType } from "../types/dashboard";
 
 interface SidebarProps {
   onLogout: () => void;
