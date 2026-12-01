@@ -7,11 +7,10 @@ import {
 import { useNavigate } from "react-router-dom";
 
 interface SidebarProps {
-  onLogout: () => void;
   onShowReports: () => void;
 }
 
-export default function Sidebar({ onLogout, onShowReports }: SidebarProps) {
+export default function Sidebar({  onShowReports }: SidebarProps) {
   const navigate = useNavigate();
 
   const handleLogout = () => {
